@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <title>تهنئة إتقان لعيد الأضحى 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @font-face {
+      font-family: 'Cairo';
+      src: url('Cairo-Regular.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading-overlay">
+    <div class="loader">جاري التحميل...</div>
+  </div>
+    <img src="30cm_300ppi.png" alt="ITQAN Logo" class="itqan-logo">
+  <h1>أدخل اسمك لتخصيص بطاقة المعايدة</h1>
+  <input type="text" id="nameInput" placeholder="اكتب اسمك هنا">
+  <div class="canvas-wrapper">
+    <canvas id="greetingCanvas"></canvas>
+    <canvas id="hiddenCanvas" style="display:none;"></canvas>
+  </div>
+  <button onclick="downloadImage()">حفظ المعايدة</button>
+
+  <script type="text/javascript" src="script.js"></script>
+  <!-- <script>
+    const displayCanvas = document.getElementById('greetingCanvas');
+    const displayCtx = displayCanvas.getContext('2d');
+    const hiddenCanvas = document.getElementById('hiddenCanvas');
+    const hiddenCtx = hiddenCanvas.getContext('2d');
+    const baseImage = new Image();
+    baseImage.src = 'ITQAN_ramadan.jpeg';
+
+    const nameInput = document.getElementById('nameInput');
+
+    const drawImageWithName = (name = '') => {
+      [ [displayCtx, displayCanvas], [hiddenCtx, hiddenCanvas] ].forEach(([ctx, canvas]) => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(baseImage, 0, 0, canvas.width, canvas.height);
+        ctx.font = 'bold 36px Cairo';
+        ctx.fillStyle = 'white';
+        ctx.textAlign = 'center';
+        ctx.fillText(name, 570, 1060);
+      });
+    };
+
+    baseImage.onload = () => {
+      drawImageWithName(nameInput.value);
+      document.getElementById('loading-overlay').style.display = 'none';
+    };
+
+    nameInput.addEventListener('input', () => {
+      drawImageWithName(nameInput.value);
+    });
+
+
+    const downloadImage = () => {
+      const name = nameInput.value.trim() || 'ramadan-greeting';
+      const link = document.createElement('a');
+      link.download = `${name}.png`;
+      link.href = hiddenCanvas.toDataURL();
+      link.click();
+    };
+  </script> -->
+</body>
+</html>

@@ -1,0 +1,154 @@
+body {
+    font-family: Cairo, sans-serif;
+    text-align: center;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+canvas {
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+
+input#nameInput {
+    display: block;
+    margin: 0 auto 20px auto;
+    padding: 10px;
+    font-size: 18px;
+    width: 100%;
+    max-width: 768px;
+    box-sizing: border-box;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #0061a6; /* ITQAN brand color */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+  
+button:hover {
+    background-color: #004d85;
+}
+
+@font-face {
+    font-family: 'Cairo';
+    src: url('fonts/Cairo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body, input, button, canvas {
+    font-family: 'Cairo', sans-serif;
+}
+
+.canvas-wrapper {
+    width: 100%;
+    max-width: 768px;
+    margin: 0 auto;
+    position: relative;
+}
+  
+canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+/* Loading Overlay Styles */
+#loading-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(255, 255, 255, 0.9);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  font-family: 'Cairo', sans-serif;
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.loader {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%   { opacity: 0.3; }
+  50%  { opacity: 1; }
+  100% { opacity: 0.3; }
+}
+
+.itqan-logo {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 150px;
+  height: auto;
+  z-index: 10;
+}
+
+canvas#greetingCanvas {
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-height: 700px) {
+  canvas {
+    height: 60vh;
+  }
+
+  h1 {
+    font-size: 1em;
+    margin: 10px 0;
+  }
+
+  input#nameInput {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 500px) {
+  .itqan-logo {
+    width: 120px;
+    top: 10px;
+    right: 10px;
+  }
+
+  h1 {
+    margin-top: 70px; /* extra space under logo */
+  }
+}
